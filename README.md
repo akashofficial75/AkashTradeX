@@ -1,20 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 📈 AkashTrade X
 
-# Run and deploy your AI Studio app
+A professional-grade trading dashboard built for real-time market analysis. AkashTrade X supports multiple interactive charts simultaneously with a clean, fast, and responsive interface — designed for traders who need precision and speed.
 
-This contains everything you need to run your app locally.
+## ✨ Features
+- 📊 Multiple chart views (candlestick, line, area, volume)
+- 🔴 Real-time data updates
+- 🛠️ Technical indicators & overlays
+- 📱 Fully responsive across all devices
+- ⚡ Lightweight, fast, and browser-based
 
-View your app in AI Studio: https://ai.studio/apps/74042130-e1b3-484a-ab01-04ad5762f255
+## 🚀 Live Demo
+🔗 :    https://akashtrade-x.netlify.app/
 
-## Run Locally
+## 🛠️ Getting Started
+```bash
+git clone https://github.com/your-username/akashtrade-x.git
+cd akashtrade-x
+open index.html
+```
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 👨‍💻 Developed By
+**AkashProg** — Building tools for modern traders.
